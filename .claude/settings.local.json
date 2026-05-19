@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p \"d:\\\\RuanJ\\\\XiaoChengXu\\\\XiaoChengXu\\\\music-app\\\\.claude\\\\agents\")",
+      "Bash(mkdir -p \"d:\\\\RuanJ\\\\XiaoChengXu\\\\XiaoChengXu\\\\music-app-frontend\\\\.claude\\\\agents\")"
+    ]
+  }
+}
